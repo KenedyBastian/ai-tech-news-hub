@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-11-28T15:04:48.858Z",
+  "generatedAt": "2026-11-29T15:05:48.764Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "7441c59b5063247a349c7272a88b2615bbb1673a",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "73f44d865de34c8bd5eb8f764de509d448f5317f",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing…",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "da0dc6110f1178a441f33fc8469d8721d237ac83",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "3973f080fe72e2589fe0696afb38868187d128db",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -690,17 +723,6 @@
       "tags": []
     },
     {
-      "id": "9824edc2f485570dbfebaeb250c78c479e993787",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T18:30:42.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "3e9a37054bc905422f78d802e70cfec58cd9fd48",
       "title": "David Fincher is being dragged for suspected use of AI in his latest film",
       "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used…",
@@ -712,17 +734,6 @@
       "tags": []
     },
     {
-      "id": "ef2ea07a8f962a95b988197a5e4be619dade0e94",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T18:02:59.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "fdd5f51e8fafafb35c32674fcd58e07060b6eb88",
       "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
       "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
@@ -730,17 +741,6 @@
       "source": "Ars Technica — AI",
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-11-24T17:34:34.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "c7d2da5c582fe3f0d662074b4d81b5e69ad85696",
-      "title": "Tidal will start banning AI-generated music next month",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead…",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-24T17:17:09.000Z",
       "category": "ai",
       "tags": []
     },
