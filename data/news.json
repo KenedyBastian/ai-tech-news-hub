@@ -1,8 +1,341 @@
 {
-  "generatedAt": "2026-11-29T15:05:48.764Z",
+  "generatedAt": "2026-11-30T18:25:44.790Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "eef128703d700735a18e576d87fd96528091a7dc",
+      "title": "npm batch approval releases for staged packages",
+      "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval.… The post npm…",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "category": "github",
+      "githubTopic": "platform",
+      "tags": []
+    },
+    {
+      "id": "7d2ca2b8649f4f28380e9a4796d2a5aae901e915",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "The GitHub Blog",
+      "sourceUrl": "https://github.blog/",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": []
+    },
+    {
+      "id": "eed62689a4a94430448bd63c9352c7179ceb8c12",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "source": "Ars Technica — AI",
+      "sourceUrl": "https://arstechnica.com/ai/",
+      "publishedAt": "2026-11-30T17:22:08.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "bb93a523288f86470c0a6c7a4f9b4dd5ebd0999a",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "b9f86688f0e4ef3952b83caee0c37661951e6fbc",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "274e258bfc751ecba0b1d2f0115a62091c9b2ac4",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a…",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "source": "MIT Technology Review — AI",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "4dbb5820bd85079e01896a38ac174b36bf01e0db",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "16cce5f2ac5b261cdb258ee39611c013bdd0350a",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "108c94cd988fccdb4fe2c596669840fd7d5f8828",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private…",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "source": "The GitHub Blog",
+      "sourceUrl": "https://github.blog/",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "category": "github",
+      "githubTopic": "advanced-security",
+      "tags": []
+    },
+    {
+      "id": "0cfad3f0695b6c5a33c53e7dbda95d9e08d90d38",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T15:59:45.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "e8e8e75816ef408c1e21ae3197b23425c3016794",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T15:45:19.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "82110fbe1c34aaa145685198f734d220c3a2d09f",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the…",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-30T15:15:41.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "bce8acca81d32af26c6321ca17993356984f61bf",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-30T15:10:04.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "7d9b2122caf56112a11d7d952cf320c358aca51b",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "272293a0d751cca700a35349794bd2c6984f3a22",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T15:05:53.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5061806588bf27c0309c3e207d583f9def5fea34",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-30T15:03:11.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "edc6d3799d6043c03436c19c902e1079c38715d4",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "220a84b3326515042566f448bbf3e1c813ae03e3",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "source": "Ars Technica — AI",
+      "sourceUrl": "https://arstechnica.com/ai/",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "c22a35ef9c87a7141789d4fe13fec66c87ff39f6",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T14:23:06.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "6d5adede3e0c0e65b75bf7c838da4a71641a9031",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T14:11:43.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "39c5aa0c0843bc0f843fcb454d381a1e352bceae",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "55ddde73d91cda0ef36f9d28b42bb08cb9f5bfba",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is…",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-30T13:47:50.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "b497ed89e6c3d6e955789c1a66495296ce03b891",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web…",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-30T13:14:30.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "007047ad1987379ab2de9490f1930f9df28d73ee",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot…",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "source": "MIT Technology Review — AI",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+      "title": "Edge AI in wonderland",
+      "summary": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5c07723381f685d8fc192434e1fb5348c6175626",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and…",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "source": "MIT Technology Review — AI",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "60e7dd75a350a2fead01f344d8a4bbaf5ac54953",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5e8e56494bfe8152f7f4823284adc18de3795afb",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "4193f290e67242931f62ef6986d53b597b47e6d7",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "bd47087ce50da6998edb5c4b7a2eeac49d24ad84",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "7441c59b5063247a349c7272a88b2615bbb1673a",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -210,17 +543,6 @@
       "tags": []
     },
     {
-      "id": "d3aa48daa62df5852a1b067eacae1265bc9a1872",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-11-26T05:05:36.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "6543e16b8f9888a5f26ba0b0ac7a30710813abe4",
       "title": "GitHub Copilot CLI v1.0.117-2",
       "summary": "**Fixed** - `copilot help extensions` no longer says your own and plugin extensions load with -p; an extension starts there only if its launch is already approved, by --allow-all-tools or --yolo or by an approval saved earlier - Built-in…",
@@ -342,39 +664,6 @@
       "tags": []
     },
     {
-      "id": "372ac891332249b4490097ec420ccfd563f45825",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T19:44:24.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "37b5c9ba932667510c47b67a8eaf7e479db38e02",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-11-25T18:52:55.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "c2211ba4f6cde58c007456579c900046d9aa6aa8",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T18:11:46.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "6359c2ce0900437371d3630aa30704e087d30f5c",
       "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
       "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting…",
@@ -382,17 +671,6 @@
       "source": "The Verge — AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "publishedAt": "2026-11-25T17:44:51.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "92419877312e3e1759775e757ee24ed23ae5f0ec",
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T17:35:58.000Z",
       "category": "ai",
       "tags": []
     },
@@ -420,17 +698,6 @@
       "tags": []
     },
     {
-      "id": "6b1c4ab3d056003c48be90a75c210421413d0b4d",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.…",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-25T16:00:59.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "49ee48d5da3d504a974fd3a09712cf2fae3ee7b5",
       "title": "Art of play in the age of AI",
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
@@ -443,17 +710,6 @@
       "tags": []
     },
     {
-      "id": "f6730ac844fe22d84efe792ac0f0c8fb6bbf0f1b",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a…",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T15:41:43.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "b45d58e25dc6779d16bc893c7a4789309c089bfc",
       "title": "How to choose the next safe step in application modernization",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
@@ -463,50 +719,6 @@
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "category": "github",
       "githubTopic": "copilot",
-      "tags": []
-    },
-    {
-      "id": "e1845ee0b548d25f61758bca2b25bc9ff235b003",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent…",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-25T14:12:33.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "28175a595e606a53e6f1613412943268f7b2296d",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T14:10:18.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "929f2b2360df76883826fba22b7eece124cae2dd",
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-25T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "9edbb62c9bcf9b95d25b037db0439497cdebc85b",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T13:00:00.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -599,17 +811,6 @@
       ]
     },
     {
-      "id": "d6a3974a1a3c345c876adefdbde2272f3b3c0426",
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a…",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-25T00:12:02.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "d8d6777ecf09078330b26ef4bab0c3d0c914ff72",
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -617,61 +818,6 @@
       "source": "Hugging Face Blog",
       "sourceUrl": "https://huggingface.co/blog",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "bc426bbbebd762f2d9ea4c599edf09e0969dae53",
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T22:27:52.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "72fd424c711a45148c031139c8195a0c15202def",
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T21:48:27.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "71615ee1ebfde34573cc0ca80d61b2954451a819",
-      "title": "Even the best AI agents struggle with everyday life",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T21:33:29.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "b1e5839c1dc50666646c47cf12c1e78cbdb5bde6",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T21:32:38.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "4d83f53e63e2d3da707f6f6d8c617e2537d50728",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-11-24T21:19:52.000Z",
       "category": "ai",
       "tags": []
     },
@@ -701,17 +847,6 @@
       ]
     },
     {
-      "id": "32af257829de969688cb2a7c428e4b6af398aa4a",
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to…",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-24T20:02:03.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "cb6f8525252b21b1de22135a2d2cd426b5e24425",
       "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
       "summary": "Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.",
@@ -719,17 +854,6 @@
       "source": "Ars Technica — AI",
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-11-24T18:47:57.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "3e9a37054bc905422f78d802e70cfec58cd9fd48",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used…",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-11-24T18:15:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1172,18 +1296,6 @@
       "tags": []
     },
     {
-      "id": "8150064cb7075766a4334c3efe382eec48dba5b7",
-      "title": "GitHub Desktop now supports multiple accounts per host",
-      "summary": "GitHub Desktop now lets you sign in with more than one account on the same host, including GitHub.com, GitHub Enterprise Server, and GHE.com. This has been one of the most… The post GitHub Desktop now supports multiple accounts per host…",
-      "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-11-20T02:06:01.000Z",
-      "category": "github",
-      "githubTopic": "enterprise",
-      "tags": []
-    },
-    {
       "id": "d15c45643214b444b1cb96cd45e0688c83d72ca2",
       "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
       "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
@@ -1552,28 +1664,6 @@
       "tags": []
     },
     {
-      "id": "bfe144881fd661a36004109ab4d0972713d6c7ac",
-      "title": "Google makes it easier to use Gemini without training AI on your data",
-      "summary": "AI training and chat history will now have separate toggles in the Gemini activity settings.",
-      "url": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history",
-      "source": "Ars Technica — AI",
-      "sourceUrl": "https://arstechnica.com/ai/",
-      "publishedAt": "2026-11-17T16:50:10.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "b5b1e8f149e4793676e46a7c433b7acb9a6f9754",
-      "title": "Ars Live: What do drone strikes on data centers mean for the future? Talk at 1 pm EST today",
-      "summary": "Ars Live discussion is happening today, November 17, at 1 pm Eastern Time.",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers",
-      "source": "Ars Technica — AI",
-      "sourceUrl": "https://arstechnica.com/ai/",
-      "publishedAt": "2026-11-17T15:28:59.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "a127bdd6bea974b0c997c227f7f75245ec54c6ed",
       "title": "Research Reports",
       "summary": "To access a report, click on the corresponding image below.",
@@ -1596,17 +1686,6 @@
       "tags": []
     },
     {
-      "id": "ea6ee25fa2b6781eceb2759399a6d83b123d0924",
-      "title": "Building trustworthy AI by fencing it in, not predicting it",
-      "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring…",
-      "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it",
-      "source": "MIT Technology Review — AI",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "publishedAt": "2026-11-16T16:04:28.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "0bc322583e6f07752d6c03547ba463417ace32e3",
       "title": "New Ask Maps features to help with holiday travel and prep",
       "summary": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
@@ -1614,17 +1693,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-11-16T14:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ef28afd6608b538d9da173c881018fab5654bdc2",
-      "title": "Building AI that can work across the enterprise",
-      "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots…",
-      "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise",
-      "source": "MIT Technology Review — AI",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "publishedAt": "2026-11-16T13:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1661,17 +1729,6 @@
       "publishedAt": "2026-11-12T22:54:52.000Z",
       "category": "github",
       "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
-      "id": "d1b4a114799fe3c5ecf3456fde02a803598718d4",
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on…",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking",
-      "source": "MIT Technology Review — AI",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "publishedAt": "2026-11-12T20:16:24.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -1764,17 +1821,6 @@
       "tags": []
     },
     {
-      "id": "d2296a64c0dc3b898a3595115c1f5ace43ee82d5",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "summary": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "url": "https://huggingface.co/blog/token-pooling",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "b73105fe4ec5f060842df3b48e42c281955ea8dc",
       "title": "Gemini Intelligence: New features, on more devices",
       "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
@@ -1783,18 +1829,6 @@
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-11-10T19:00:00.000Z",
       "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "b840bc26c8ceecf9900ecd6d3a97213b557aad82",
-      "title": "Git security vulnerabilities announced",
-      "summary": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on…",
-      "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7",
-      "source": "The GitHub Blog",
-      "sourceUrl": "https://github.blog/",
-      "publishedAt": "2026-11-10T18:00:00.000Z",
-      "category": "github",
-      "githubTopic": "advanced-security",
       "tags": []
     },
     {
@@ -1817,29 +1851,6 @@
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "724fae9251483a53cc93e1b086445897a9598c39",
-      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "summary": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "5cecc12e376b047e5662e0af1890278891b48418",
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A…",
-      "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering",
-      "source": "The GitHub Blog",
-      "sourceUrl": "https://github.blog/",
-      "publishedAt": "2026-11-06T22:15:59.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
       "tags": []
     },
     {
@@ -1989,17 +2000,6 @@
       "source": "Microsoft Source — AI",
       "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
       "publishedAt": "2026-10-20T12:28:37.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "bcb4cee530f872558463ae2df55ebbe213944233",
-      "title": "Missed a lecture? This AI agent at Bar-Ilan University helps students catch up",
-      "summary": "The post Missed a lecture? This AI agent at Bar-Ilan University helps students catch up appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/missed-a-lecture-this-ai-agent-at-bar-ilan-university-helps-students-catch-up",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-10-15T15:22:58.000Z",
       "category": "ai",
       "tags": []
     }
