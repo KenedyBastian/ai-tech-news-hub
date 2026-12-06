@@ -1,8 +1,63 @@
 {
-  "generatedAt": "2026-12-05T15:15:11.259Z",
+  "generatedAt": "2026-12-06T15:16:40.179Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "f9c8f6bb2c9b446396a7f6b8439f578ea12bc133",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "4e3a8ed43e49733cbe3160d4831fcab2b74726ca",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "7a276583ac01b2a727e82eb0b0c3b8c3f29750b8",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "7a8762607f9674f774e586c48929e4764e8470a1",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "84099a80f39a3bf65cc72aae318ea15803d311e8",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -11,6 +66,17 @@
       "source": "The Verge — AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "publishedAt": "2026-12-05T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -549,17 +615,6 @@
       "tags": []
     },
     {
-      "id": "016489a39aedccde9eafe458965d835ea99b3f4b",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go…",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-03T17:42:52.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "c3c4b3b0cd855f1f94a36ef54f15f0710c65fe7d",
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
@@ -567,17 +622,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-03T17:36:34.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "09a2823483dfb1f76dd3ff7b575f8964f6a7f64e",
-      "title": "LinkedIn still has a ton of AI posts",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-03T17:30:05.000Z",
       "category": "ai",
       "tags": []
     },
@@ -736,17 +780,6 @@
       "tags": []
     },
     {
-      "id": "a2bbe835331410057b1d40d8c4089c1145b85aa2",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-03T02:10:36.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "4fccf6610bb805c861c7b7de3ada86aba7b49c5b",
       "title": "GitHub Copilot CLI v1.0.120-2",
       "summary": "**Fixed** - Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`. - Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing…",
@@ -773,17 +806,6 @@
       "tags": [
         "prerelease"
       ]
-    },
-    {
-      "id": "de332f513811920a86ee8d272c1b1aff10589330",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-02T20:46:53.000Z",
-      "category": "ai",
-      "tags": []
     },
     {
       "id": "f8368165f9191ea024f2cfe50fa5f8849574a545",
@@ -818,17 +840,6 @@
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
       "publishedAt": "2026-12-02T20:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "82621b6b317e970c828d83b9ec14bb5e971a15dc",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-02T19:29:16.000Z",
       "category": "ai",
       "tags": []
     },
@@ -881,7 +892,7 @@
     {
       "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
@@ -1604,21 +1615,10 @@
       "tags": []
     },
     {
-      "id": "ec442b764e041cd285d6ece959606d2241d7d5c3",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "99b93f3e10984935a6ab283857e5b97c678a706d",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "id": "7a6462e387eb267a9c42da1ffaa35959c095f129",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
       "publishedAt": "2026-11-24T00:00:00.000Z",
@@ -1984,29 +1984,6 @@
       "source": "GitHub CLI Releases",
       "sourceUrl": "https://github.com/cli/cli/releases",
       "publishedAt": "2026-10-23T16:24:01.000Z",
-      "category": "github",
-      "githubTopic": "platform",
-      "tags": []
-    },
-    {
-      "id": "e38a3ad2196f1022dbb630a6ec269bedf0ae16be",
-      "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
-      "summary": "The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-10-21T16:24:40.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "270ebce8e439328894114ffce46bca01cc9b3f22",
-      "title": "GitHub CLI v2.103.0",
-      "summary": "## Expiring, auto-refreshing OAuth tokens (preview) `gh` can now sign in with expiring OAuth credentials that it refreshes automatically. When you opt in, `gh` stores a short-lived access token alongside a rotating refresh token and…",
-      "url": "https://github.com/cli/cli/releases/tag/v2.103.0",
-      "source": "GitHub CLI Releases",
-      "sourceUrl": "https://github.com/cli/cli/releases",
-      "publishedAt": "2026-10-21T15:33:31.000Z",
       "category": "github",
       "githubTopic": "platform",
       "tags": []
