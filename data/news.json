@@ -1,8 +1,160 @@
 {
-  "generatedAt": "2026-12-11T22:54:39.121Z",
+  "generatedAt": "2026-12-12T21:36:29.650Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "534a152f98bc5a769a41ba31d8347220b425d4b2",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "edd0991a2df6464e3816701873af5c159263d0ac",
+      "title": "Decision models in GitHub Copilot",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": []
+    },
+    {
+      "id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "77fc56c4ac3c2f613be64dd54cab4a99b406c75c",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "ee664cb86545b692d7236cc3c6e7737ca48873a3",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "be3cd8a1227feda5568d44d2791199b94e10df51",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "c4d283eb67132a0e971a7ed19fe216c73563beb6",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5bd7b053404ab11277b55c67e78792df1bce1df4",
+      "title": "GitHub Copilot CLI v1.0.126-2",
+      "summary": "**Fixed** - Keep automatic tool approval with --yolo disabled when a required managed settings refresh fails before any policy is loaded. - Fix conversation compaction failures when replaying tool searches with long argument names. - Press…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-12T01:17:01.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "7b467ee777e9df43b98346b65c0b81f16f5a7519",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub…",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-12T00:36:06.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": []
+    },
+    {
+      "id": "f94172acd1ba216d42ca17a79b3fd49b43ebb89d",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "fc9f516dbeaccbb2d5a4db15f8211ae750a34718",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub…",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-12T00:11:13.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": []
+    },
+    {
+      "id": "1c8aad50fffc5ec1bf25c683decbc6d2ca3331e0",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "bb317b2e3b23fa22db77f4c9b82501c897a1e962",
+      "title": "GitHub Copilot CLI v1.0.126-1",
+      "summary": "**Fixed** - Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add. - Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection. -…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-1",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-11T22:58:04.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
     {
       "id": "3e6302f57c08327062430f8bb1e197a5323b23a4",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -98,7 +250,7 @@
     {
       "id": "06709e64f54628cee97202b6fb7e0ac91216bf53",
       "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
@@ -297,17 +449,6 @@
       "tags": []
     },
     {
-      "id": "2428f0133924e16a969319049ae8b94b128b4460",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will…",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-10T21:28:16.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "81558f0d65648e36e3fa2f3882a6ddb7d10b5196",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -362,17 +503,6 @@
       "publishedAt": "2026-12-10T19:34:24.000Z",
       "category": "github",
       "githubTopic": "copilot",
-      "tags": []
-    },
-    {
-      "id": "d02666a7309a68d7750798fd2c2d59a182dbfcb5",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users…",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-10T19:29:32.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -443,17 +573,6 @@
       "publishedAt": "2026-12-10T17:42:01.000Z",
       "category": "github",
       "githubTopic": "copilot",
-      "tags": []
-    },
-    {
-      "id": "59b6da046898756c733d6f6c5541d16d0b90e6c6",
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases,…",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-10T17:37:01.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -562,17 +681,6 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "f85277cb2d32998babcb02bc05958fc4d16b241e",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single…",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "category": "ai",
       "tags": []
@@ -737,18 +845,6 @@
       "tags": []
     },
     {
-      "id": "e378f0f157bfc8a71dd00501f49a774903943576",
-      "title": "Severity filters for GitHub Copilot code review",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-09T22:36:10.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": []
-    },
-    {
       "id": "14fd495f21ac0df8714ee4838681dc5a3671c02e",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -756,50 +852,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-09T22:30:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ce6623aceb7dac4f70d6132616788822007e28de",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-09T22:26:39.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "386249681c5e7a2b357d5a6efca5bb4857f80e36",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-09T22:19:32.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "f4d0bb4938f25005f01da82093b5daf35fb150c8",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-09T21:48:56.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "6c9de9b35b721262ff0cbd18ee50a142c62d9d50",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-09T21:17:22.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1004,30 +1056,6 @@
       "tags": [
         "prerelease"
       ]
-    },
-    {
-      "id": "2ef23e41be3799c46afc982fc080736defadb4b1",
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted…",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-08T22:21:55.000Z",
-      "category": "github",
-      "githubTopic": "advanced-security",
-      "tags": []
-    },
-    {
-      "id": "3e7593d27c5e77abfbb8eb2cc2abb03fba83f89f",
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause…",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-08T21:56:45.000Z",
-      "category": "github",
-      "githubTopic": "advanced-security",
-      "tags": []
     },
     {
       "id": "4c7eb2e4f7d16ca6db5acb9bcb2fbdbd585c718c",
@@ -1365,20 +1393,6 @@
       "tags": []
     },
     {
-      "id": "10e94fdad06ca1a4726cae20444f2cc0ef6cdb78",
-      "title": "GitHub Copilot CLI v1.0.122-1",
-      "summary": "**Added** - Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized **Improved** - Update Browser Use to 0.3.0 with browser profile names in prompts, more…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-1",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-04T23:05:17.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "75242ab176a8dd8d2091d2eb4478c204547614c2",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -1388,20 +1402,6 @@
       "publishedAt": "2026-12-04T20:37:49.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "7326787496fc156e42c88a537ba0adf4d82a033e",
-      "title": "GitHub Copilot CLI v1.0.122-0",
-      "summary": "**Added** - Set `workspaceIndependent: true` in your MCP config to make tools from eligible local MCP servers available faster across workspaces. **Improved** - Set COPILOT_OTEL_FILE_EXPORTER_MAX_BYTES to opt in to size-based rollover for…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-0",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-04T20:14:01.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "9d208886566157201476ec2257b0891d4e120b65",
