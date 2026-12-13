@@ -1,8 +1,55 @@
 {
-  "generatedAt": "2026-12-12T21:36:29.650Z",
+  "generatedAt": "2026-12-13T20:56:21.969Z",
   "isDemoDataset": false,
-  "sourceCount": 13,
+  "sourceCount": 12,
   "items": [
+    {
+      "id": "009ee34a540fc70489cf83f3835731766bcdf2fa",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "20e7485230e4f27fe1e7a8c1aa7b6f8c5cda2386",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "19c6a327d78a4daf0b6faa477232b0c7d464b197",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "82f5857e1348be5e384e713818a51b56ba4df3dd",
+      "title": "GitHub Copilot CLI v1.0.126-3",
+      "summary": "**Added** - Add GPT-6.3 Astra to the model picker for accounts with access. - Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI. **Improved** - Programmatic tool calls show…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-13T05:00:03.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
     {
       "id": "534a152f98bc5a769a41ba31d8347220b425d4b2",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -708,17 +755,6 @@
       "tags": []
     },
     {
-      "id": "5581819638234f24fab99b59ae8aa4b8661e4e09",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
       "title": "Additional privacy information for Australian users",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
@@ -778,17 +814,6 @@
       ]
     },
     {
-      "id": "0ecba7bc17e68bd029649c5483d12fd0b80511ca",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "474adca662cdb0f384ee6dbe53621b472720f640",
       "title": "GitHub availability report: November 2026",
       "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
@@ -798,17 +823,6 @@
       "publishedAt": "2026-12-10T01:36:41.000Z",
       "category": "github",
       "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
-      "id": "31333bd81bd680c654ecf4f69e292d92b6feeb22",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -1337,18 +1351,6 @@
       "tags": []
     },
     {
-      "id": "8bc5941965fb0096a0427d6d801c20f513b996b2",
-      "title": "GitHub Copilot CLI v1.0.122",
-      "summary": "2026-12-07 - Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized - Set `workspaceIndependent: true` in your MCP config to make tools from eligible local…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-07T14:55:03.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": []
-    },
-    {
       "id": "4c56423b6e98133012b75273b3082c7ef2715ebb",
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
@@ -1478,17 +1480,6 @@
       "source": "Ars Technica — AI",
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-12-03T18:39:06.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "008dedf75c006632585cdd4542a36458f09ab234",
-      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-      "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-12-03T18:08:41.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1644,17 +1635,6 @@
       "source": "Hugging Face Blog",
       "sourceUrl": "https://huggingface.co/blog",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
-      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-12-01T20:48:14.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1916,17 +1896,6 @@
       "publishedAt": "2026-11-18T00:18:35.000Z",
       "category": "github",
       "githubTopic": "platform",
-      "tags": []
-    },
-    {
-      "id": "2adb42fb63722b0af73f8f6a9eaa8fd97bc59963",
-      "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
-      "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source.",
-      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-11-17T18:10:16.000Z",
-      "category": "ai",
       "tags": []
     },
     {
