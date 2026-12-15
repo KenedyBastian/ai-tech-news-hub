@@ -1,8 +1,362 @@
 {
-  "generatedAt": "2026-12-13T20:56:21.969Z",
+  "generatedAt": "2026-12-15T00:37:41.161Z",
   "isDemoDataset": false,
-  "sourceCount": 12,
+  "sourceCount": 13,
   "items": [
+    {
+      "id": "478a0ab959210fe3741e40a9a7679c2224abe57f",
+      "title": "GitHub Copilot CLI v1.0.127-1",
+      "summary": "**Fixed** - Keep queued prompts from getting stuck when your organization's MCP policy refreshes successfully while a subagent is running.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-1",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-14T23:15:55.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "1efe0262721335417a1974bd29c50196a4d6f66d",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "c88bf1ed2f2279cc9ec8cb8131389913e5373067",
+      "title": "GitHub Copilot CLI v1.0.127-0",
+      "summary": "**Improved** - Use updated time zone rules for scheduled runs and displayed quota reset times in regions where local offsets changed. **Fixed** - In manual permission mode, ACP sessions ask before running read-only shell commands (marked…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-0",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-14T20:19:30.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "d32a0756e6b789b0cf59fef71a6bec005c1bda43",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing…",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-14T20:10:38.000Z",
+      "category": "github",
+      "githubTopic": "developer-updates",
+      "tags": []
+    },
+    {
+      "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "34a2aa26c8041a24869fc64cfcc0d982c29fd389",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "359b4009f9ec8ec64474e5f21b7284768c02a8c7",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "a88f38f77d6d1d53e275fce7dd0a70d3fd78ac15",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "6766033d8d60957554c7eb81a30589754986bfad",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri…",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T18:32:19.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "6552f1a960d0e4ada124ae674585c784ade052c3",
+      "title": "Package firewall now supports Python packages",
+      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first…",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-14T18:23:16.000Z",
+      "category": "github",
+      "githubTopic": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "summary": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4…",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T18:16:12.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "d84290cc0bf08ee64a6fd5e3dcc23b8d2c9cfcb5",
+      "title": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist…",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "source": "MIT Technology Review — AI",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "87971e281c9e62261a202ff2c606f99e60b891ba",
+      "title": "CodeQL CLI v2.27.7",
+      "summary": "### Breaking Changes - `--github-auth-stdin`, `--registries-auth-stdin` and `--external-repository-token-stdin` no longer accept a value on the command line, as in `--github-auth-stdin= `. Pass the value on standard input instead, or omit…",
+      "url": "https://github.com/github/codeql-cli-binaries/releases/tag/v2.27.7",
+      "source": "CodeQL CLI Releases",
+      "sourceUrl": "https://github.com/github/codeql-cli-binaries/releases",
+      "publishedAt": "2026-12-14T17:56:11.000Z",
+      "category": "github",
+      "githubTopic": "advanced-security",
+      "tags": []
+    },
+    {
+      "id": "ae77276cff230bae7f51bba4ec73ffa68bdbc338",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over…",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T17:37:01.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "f9601cfc923bcf86cda6292549d116df3582c585",
+      "title": "GitHub Copilot CLI v1.0.126",
+      "summary": "2026-12-14 - Add GPT-6.3 Astra to the model picker for accounts with access. - Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI. - Copilot CLI in headless server mode…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-14T17:03:48.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": []
+    },
+    {
+      "id": "d6ede1bb534fade717076fad71ba436782482591",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+      "source": "Ars Technica — AI",
+      "sourceUrl": "https://arstechnica.com/ai/",
+      "publishedAt": "2026-12-14T17:00:04.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark…",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "159b9c9c724dd41ef5001a73ad5804b6deffa578",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "b9eb9198d54061564d659d096abde8241859a7c6",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "841bfb967b9d51753b30350a48ef0a6082ade513",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.…",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T15:27:04.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "764fda784ae2921ff7603a2436208eeaaa64f8a2",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time.…",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "47fe56ce134965c554f48717550058d05b0ff571",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+      "source": "Ars Technica — AI",
+      "sourceUrl": "https://arstechnica.com/ai/",
+      "publishedAt": "2026-12-14T12:00:59.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "80eb9607f7562d43de41d5fa86775557ddcced33",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview…",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+      "source": "MIT Technology Review — AI",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/news",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "e92df6d024851bcad87acbed5f733a526e05f85b",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "63861251f390d730b9950877ef396d77c09b75b5",
+      "title": "GitHub Copilot CLI v1.0.126-4",
+      "summary": "**Improved** - Update Browser Use to 0.4.0 with faster script execution, more reliable navigation, and preserved browser authorization across updates **Fixed** - Copilot CLI in headless server mode reuses MCP OAuth sign-ins across…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-13T21:47:11.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
     {
       "id": "009ee34a540fc70489cf83f3835731766bcdf2fa",
       "title": "Claude users’ biggest request is AI safety",
@@ -15,10 +369,10 @@
       "tags": []
     },
     {
-      "id": "20e7485230e4f27fe1e7a8c1aa7b6f8c5cda2386",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "id": "5fbbe50d14e70240c2918741a51d373b42fb02f6",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-13T16:00:00.000Z",
@@ -52,7 +406,7 @@
     },
     {
       "id": "534a152f98bc5a769a41ba31d8347220b425d4b2",
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Google may have paused its work with data-labeling startup Mercor",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
       "source": "TechCrunch — Artificial Intelligence",
@@ -178,17 +532,6 @@
       "tags": []
     },
     {
-      "id": "1c8aad50fffc5ec1bf25c683decbc6d2ca3331e0",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "bb317b2e3b23fa22db77f4c9b82501c897a1e962",
       "title": "GitHub Copilot CLI v1.0.126-1",
       "summary": "**Fixed** - Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add. - Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection. -…",
@@ -234,17 +577,6 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "b981da76d36a5bc0851b4fa0b68f7789120e9698",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "category": "ai",
       "tags": []
@@ -302,50 +634,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-11T15:59:27.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "34b91454b0bcf045d38ba7073f137f34dad75b3e",
-      "title": "The minimalist phones are starting to figure it out",
-      "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light Phone has been hearing the same bit of…",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "2e75e39e5d59c7fc305fc24f688c143053cf3cf1",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a…",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "54204154201bc888a598b05c85bf277ab77f5c50",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and…",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "c5732a93a8de8dd090d12107bd35ebde4fe1ffdf",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-11T09:07:13.000Z",
       "category": "ai",
       "tags": []
     },
@@ -485,17 +773,6 @@
       "tags": []
     },
     {
-      "id": "fdcb2aed703afd5cfc311e1b4b36b4f184e8243e",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as…",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-10T21:59:56.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "81558f0d65648e36e3fa2f3882a6ddb7d10b5196",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -503,17 +780,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-10T21:20:03.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "63ac3dcd4812ec532b2202bf023404c1b946bf5f",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T21:14:59.000Z",
       "category": "ai",
       "tags": []
     },
@@ -564,17 +830,6 @@
       "tags": []
     },
     {
-      "id": "462c3e4ce92da2abeb0eb0f7b2d2720ef26f84b0",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T18:49:39.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "0624e1c040b9988673aec0f105b3ae0fb2946efc",
       "title": "Issue artifacts are now generally available",
       "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now…",
@@ -606,18 +861,6 @@
       "source": "GitHub Changelog",
       "sourceUrl": "https://github.blog/changelog/",
       "publishedAt": "2026-12-10T17:56:49.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": []
-    },
-    {
-      "id": "230d65e54f63ca9335b5033fe82da07159ac596d",
-      "title": "Image generation in GitHub Copilot is generally available",
-      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-10T17:42:01.000Z",
       "category": "github",
       "githubTopic": "copilot",
       "tags": []
@@ -667,17 +910,6 @@
       "tags": []
     },
     {
-      "id": "6ea6e0d3bff110e2d7e3f5762d80eebf7d91513a",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T16:39:55.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "1db7d8237c51fcc580b12f1c8a05d09b76e226ef",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
@@ -685,28 +917,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-10T16:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "3ce54a81c8537bfa68379555d9b932077f9f5825",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "8474899cf0fe0912e13919f6a6b0a9d22d3471a1",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T15:20:13.000Z",
       "category": "ai",
       "tags": []
     },
@@ -729,17 +939,6 @@
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
       "publishedAt": "2026-12-10T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "77e51cc4a09ceccdecdbceba0c6fd3eedfcbe280",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-10T14:58:02.000Z",
       "category": "ai",
       "tags": []
     },
@@ -785,18 +984,6 @@
       "sourceUrl": "https://openai.com/news",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ec223c89fd559a42a28a7dba96ea32a6ec43ad92",
-      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and…",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-10T06:51:01.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
       "tags": []
     },
     {
@@ -925,17 +1112,6 @@
       "source": "OpenAI News",
       "sourceUrl": "https://openai.com/news",
       "publishedAt": "2026-12-09T18:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ea9365aaf40a5383d5aa430ca30bbab0f1cc76fd",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-12-09T17:04:49.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1153,18 +1329,6 @@
       "tags": []
     },
     {
-      "id": "b05ca392a32023f015e6a9246ff2c4f7af1178b6",
-      "title": "GitHub Copilot CLI v1.0.123",
-      "summary": "2026-12-08 - Copilot CLI warns when skill information is shortened or omitted because it exceeds the prompt budget and points to `SKILL_CHAR_BUDGET` to adjust the limit. - Opt in to programmatic tool calling in /settings. It is off by…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-08T17:43:40.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": []
-    },
-    {
       "id": "4e1f3dede36d18588c46604b528215ea36481557",
       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
       "summary": "The new model rolls out across Google's Gemini ecosystem today.",
@@ -1242,20 +1406,6 @@
       "tags": []
     },
     {
-      "id": "77c91ae80cf3e2d970476fccf6dd6611a3bf3ba5",
-      "title": "GitHub Copilot CLI v1.0.123-2",
-      "summary": "**Improved** - On supported Windows hosts, retry sandbox creation with narrower permissions when IT policy blocks it. - When the sandbox blocks a command partway through, you can add the path and let Copilot continue without re-running the…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-2",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-08T02:13:12.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
       "title": "Post-quantum SSH on the Hub",
       "summary": "Post-quantum SSH on the Hub",
@@ -1265,34 +1415,6 @@
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "29cd1d74df6eea4b7250d97bdec9e5adfe0b41fa",
-      "title": "GitHub Copilot CLI v1.0.123-1",
-      "summary": "**Improved** - Let agents load, inspect, configure, select, and navigate Session Log Viewer canvases **Fixed** - When the content filter stops a reply, the notice that the model returned no content now appears once instead of repeating. -…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-1",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-07T23:28:06.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
-      "id": "3c15e56da9f3be320fe893c9b9f6e9807dab5aea",
-      "title": "GitHub Copilot CLI v1.0.123-0",
-      "summary": "**Added** - Copilot CLI warns when skill information is shortened or omitted because it exceeds the prompt budget and points to `SKILL_CHAR_BUDGET` to adjust the limit. - Opt in to programmatic tool calling in /settings. It is off by…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-0",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-07T20:29:22.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "82cdf9a3f7220dfe78b71d8a889ff99da016d7d5",
@@ -1440,17 +1562,6 @@
       "tags": []
     },
     {
-      "id": "6c7d117aaa8ba0fcb7505ee00f489d52b74dc320",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "dbb2285f26a4166af3115c22229b367bca84b54e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -1484,6 +1595,17 @@
       "tags": []
     },
     {
+      "id": "008dedf75c006632585cdd4542a36458f09ab234",
+      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+      "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands",
+      "source": "Microsoft Source — AI",
+      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
+      "publishedAt": "2026-12-03T18:08:41.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
       "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -1502,17 +1624,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1546,50 +1657,6 @@
       "source": "MIT Technology Review — AI",
       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "66a22631f3539625c7f41725cee3e94a8cb8ef53",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "f2921a4160401be42a4d31b053a4f89959b12001",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "94e1925493f4c6d42255e71f2f1d4222c6442991",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/news",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1639,6 +1706,17 @@
       "tags": []
     },
     {
+      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
+      "source": "Microsoft Source — AI",
+      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
+      "publishedAt": "2026-12-01T20:48:14.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
       "id": "cdef79e1a209bba9d24ad95683e1b7e69759cde2",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
@@ -1646,28 +1724,6 @@
       "source": "Ars Technica — AI",
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-12-01T19:17:08.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "22a8b089e671f565b6bcd55f684e040405d98462",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.…",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "source": "MIT Technology Review — AI",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "87b7d18bd6655164cce03938aa439a39013c17e0",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look…",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-      "source": "MIT Technology Review — AI",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1690,28 +1746,6 @@
       "source": "Hugging Face Blog",
       "sourceUrl": "https://huggingface.co/blog",
       "publishedAt": "2026-11-30T22:15:02.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "81c9ea626aaa33399fc065d7e8fa6252b819c5e5",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-      "source": "Ars Technica — AI",
-      "sourceUrl": "https://arstechnica.com/ai/",
-      "publishedAt": "2026-11-30T22:07:30.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "75b8ecfe3cd0ba826dec315b244bd4ce27804dc9",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-      "source": "Ars Technica — AI",
-      "sourceUrl": "https://arstechnica.com/ai/",
-      "publishedAt": "2026-11-30T20:13:36.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1896,6 +1930,17 @@
       "publishedAt": "2026-11-18T00:18:35.000Z",
       "category": "github",
       "githubTopic": "platform",
+      "tags": []
+    },
+    {
+      "id": "2adb42fb63722b0af73f8f6a9eaa8fd97bc59963",
+      "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+      "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source.",
+      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences",
+      "source": "Microsoft Source — AI",
+      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
+      "publishedAt": "2026-11-17T18:10:16.000Z",
+      "category": "ai",
       "tags": []
     },
     {
