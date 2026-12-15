@@ -91,6 +91,34 @@ export function withFallbackWindow(
   return { results: widened, widened: true };
 }
 
+/**
+ * Picks a short "what's happening right now" highlight list for the home
+ * page hero. Prefers the most recent AI-category stories (the site's core
+ * focus), then backfills with the most recent items overall so the
+ * highlight never looks sparse on a quiet AI week. Input is expected to
+ * already be sorted newest-first (as `queryNewsItems`/`buildNewsResponse`
+ * return), but this re-sorts defensively so it's safe to call on any list.
+ */
+export function selectTopStories(items: NewsItem[], count = 3): NewsItem[] {
+  const sorted = [...items].sort((a, b) =>
+    b.publishedAt.localeCompare(a.publishedAt),
+  );
+  const prioritized = [
+    ...sorted.filter((item) => item.category === "ai"),
+    ...sorted.filter((item) => item.category !== "ai"),
+  ];
+
+  const seen = new Set<string>();
+  const result: NewsItem[] = [];
+  for (const item of prioritized) {
+    if (seen.has(item.id)) continue;
+    seen.add(item.id);
+    result.push(item);
+    if (result.length >= count) break;
+  }
+  return result;
+}
+
 export interface NewsResponsePayload {
   items: NewsItem[];
   total: number;
