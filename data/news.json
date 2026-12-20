@@ -1,8 +1,63 @@
 {
-  "generatedAt": "2026-12-19T11:31:19.266Z",
+  "generatedAt": "2026-12-20T11:40:26.875Z",
   "isDemoDataset": false,
-  "sourceCount": 13,
+  "sourceCount": 12,
   "items": [
+    {
+      "id": "db3842156396b615935ce90f60e7d6544cbf441d",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "a0810aa18a74df2c7cdf1e705a3597a885c71d03",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "62ac0a4ffafce5f9cc0df7c4afc54232647085e5",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement,…",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "628588c4c4ef8887f7da43a64e6418aa31e1d907",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "5d21ce2fab08b7032becf2d396a8c8c55ece54bc",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -708,28 +763,6 @@
       "tags": []
     },
     {
-      "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI…",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "37aec233da59b458d222f10caa8360f2e6758c7f",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "c4b0537d737b2e359022b84d0dfffe8ba8373866",
       "title": "What artists taught us about creative tools in 2026",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -737,17 +770,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-17T14:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "beea060f09140f09f3afc063229bf14e45af42b4",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents…",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -770,17 +792,6 @@
       "source": "MIT Technology Review — AI",
       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "publishedAt": "2026-12-17T09:40:09.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "05d1211086e2e6b62a1c79d4f709c1a40c93eddf",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
       "category": "ai",
       "tags": []
     },
@@ -879,17 +890,6 @@
       "source": "Ars Technica — AI",
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-12-16T18:47:34.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1862,17 +1862,6 @@
       "tags": []
     },
     {
-      "id": "008dedf75c006632585cdd4542a36458f09ab234",
-      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-      "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-12-03T18:08:41.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -1891,17 +1880,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
-      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
-      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-12-01T20:48:14.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1951,17 +1929,6 @@
       "publishedAt": "2026-11-18T00:18:35.000Z",
       "category": "github",
       "githubTopic": "platform",
-      "tags": []
-    },
-    {
-      "id": "2adb42fb63722b0af73f8f6a9eaa8fd97bc59963",
-      "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
-      "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source.",
-      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-11-17T18:10:16.000Z",
-      "category": "ai",
       "tags": []
     },
     {
