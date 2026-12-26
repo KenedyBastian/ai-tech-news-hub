@@ -1,8 +1,61 @@
 {
-  "generatedAt": "2026-12-25T13:05:53.490Z",
+  "generatedAt": "2026-12-26T12:28:37.824Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "cbb8a5c10c62fb45b0ed6044b5ad6ca108f55e6e",
+      "title": "GitHub Copilot CLI v1.0.130-12",
+      "summary": "Fixes and changes",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-12",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-26T01:19:02.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "c29ce0efef089af14631f4c1a8df753e073b7033",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "837e578dc5201169a8051d555e6454c1211dc4ed",
+      "title": "GitHub Copilot CLI v1.0.130-11",
+      "summary": "**Improved** - See the first response begin sooner after startup and resume large sessions faster on Windows. **Fixed** - `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-11",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-25T23:12:45.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "0fe266afb9d174640e4cf4b7ca80c64e52a52913",
+      "title": "GitHub Copilot CLI v1.0.130-10",
+      "summary": "**Added** - Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests. **Improved** - Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-25T20:18:12.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
     {
       "id": "c1091c55604d60f6c2c34a84264fae6431734663",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -729,17 +782,6 @@
       "tags": []
     },
     {
-      "id": "5c9f69a453474689e3a27cae9155b0a4093c2a41",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-21T17:42:29.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "db3041f9143365e7aa801308deac83f803ed4078",
       "title": "Highlights from Git 2.98",
       "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
@@ -1401,18 +1443,6 @@
       "tags": []
     },
     {
-      "id": "33bfc2beacc484be3003b3794b8dab58c81cb95a",
-      "title": "GitHub Copilot CLI v1.0.128",
-      "summary": "2026-12-16 - Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions. - Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra. - Let organizations configure new CLI…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-16T13:07:11.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": []
-    },
-    {
       "id": "50a4dae2f9d5a998c72e539e0f24f1b34de2d54e",
       "title": "Making data security an advantage in the AI era",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum…",
@@ -1446,20 +1476,6 @@
       "tags": []
     },
     {
-      "id": "4165349e8cce6115209cf70c47c871d6f43c9c41",
-      "title": "GitHub Copilot CLI v1.0.128-2",
-      "summary": "**Added** - Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions. - Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra. **Improved** - With device policy,…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-2",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-16T01:47:26.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -1480,20 +1496,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "a4b72760d61ed2ebebe8760eb0b248754a883aab",
-      "title": "GitHub Copilot CLI v1.0.128-1",
-      "summary": "**Fixed** - Switch to an available Copilot model when your current model is retired or disabled for your account. - Wait until active `!` shell commands finish before responding to background task completions. - Avoid a second approval…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-1",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-15T23:18:48.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "6d93aeb792ef1713cfe10daed15aba1e1da9fc9b",
