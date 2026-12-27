@@ -1,8 +1,42 @@
 {
-  "generatedAt": "2026-12-26T12:28:37.824Z",
+  "generatedAt": "2026-12-27T12:42:21.394Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "91b43cc492d4ece7355bb4696693626b7070db29",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "dd4abddd92cf43956a3f7934da96a2b8c00450dd",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "source": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/",
+      "publishedAt": "2026-12-26T20:43:11.000Z",
+      "category": "github",
+      "githubTopic": "advanced-security",
+      "tags": []
+    },
+    {
+      "id": "fc0b80cb7d7c5bdac453db6c76f8c4d8465eabf0",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "cbb8a5c10c62fb45b0ed6044b5ad6ca108f55e6e",
       "title": "GitHub Copilot CLI v1.0.130-12",
@@ -737,17 +771,6 @@
       "tags": []
     },
     {
-      "id": "054103a3449e6684c613882202d03e8550b11a6f",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-21T18:13:37.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -768,17 +791,6 @@
       "publishedAt": "2026-12-21T18:07:50.000Z",
       "category": "github",
       "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
-      "id": "4c66e0b85ebe4730d5ea5048e9264a1076c4a38f",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-21T18:05:35.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -954,18 +966,6 @@
       "sourceUrl": "https://arstechnica.com/ai/",
       "publishedAt": "2026-12-18T21:59:31.000Z",
       "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "75a9bf7d0639e169adc9b0fd7c2074b2a72170e6",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on…",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "source": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/",
-      "publishedAt": "2026-12-18T19:18:01.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
       "tags": []
     },
     {
