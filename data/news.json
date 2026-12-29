@@ -1,8 +1,139 @@
 {
-  "generatedAt": "2026-12-28T15:38:52.521Z",
+  "generatedAt": "2026-12-29T14:35:25.377Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "93360efa514ae5330add659a3ff61459438137b6",
+      "title": "GitHub Copilot CLI v1.0.130-15",
+      "summary": "**Fixed** - Follow-up requests to WebSocket-enabled models recover when the server no longer recognizes the previous response, instead of failing with a 400 internal server error.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-15",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-29T01:11:50.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "189119f72cb0c7fbf4bce9deec81783bc2368a2f",
+      "title": "GitHub Copilot CLI v1.0.130-14",
+      "summary": "**Fixed** - Show shell command output inline in Zed and other ACP clients that support terminal output. - Pressing Esc twice restores an unanswered prompt for editing even if it had to wait before it ran, for example during a managed…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-14",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-28T22:56:24.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "0b23b08d87a7efd1baccd661dae480fcb029340d",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "85c63f7564c7efc98a42c76828b3413e66b33f20",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "ea8ea761d974253da80433c8ff4c7a1d430978ac",
+      "title": "GitHub Copilot CLI v1.0.130-13",
+      "summary": "**Improved** - With saved command rules, a script that reads a file outside the allowed folders through a quoted variable now asks for permission, unless it also runs a script file. Use --add-dir to allow a folder **Fixed** - Fix…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-13",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-28T20:09:20.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "1710eb37c656ce8d385896b9bc9f56e363951087",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "fd9c32f41659fc5c1cc58faf218ddd6423a5fd08",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS:…",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "source": "The GitHub Blog",
+      "sourceUrl": "https://github.blog/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "category": "github",
+      "githubTopic": "developer-updates",
+      "tags": []
+    },
     {
       "id": "15b7a4e9afcab762f290d1a57dcb7122a87e0dc6",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -94,7 +225,7 @@
     {
       "id": "91b43cc492d4ece7355bb4696693626b7070db29",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
@@ -299,28 +430,6 @@
       "tags": []
     },
     {
-      "id": "ec3aab4dd015bcdef7beea4ab318589566d73246",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in…",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "6ef33df76d899f03c66024c56096abf2ac7b44fe",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
@@ -428,17 +537,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-23T16:43:29.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR,…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-23T16:07:21.000Z",
       "category": "ai",
       "tags": []
     },
@@ -620,28 +718,6 @@
       "tags": []
     },
     {
-      "id": "520c04e3cccbb4862e48b285d1768a957d309a2c",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "8623c0de10b7b597a0d40b9886717a480ff7ea0b",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -724,17 +800,6 @@
       "publishedAt": "2026-12-21T22:00:36.000Z",
       "category": "github",
       "githubTopic": "copilot",
-      "tags": []
-    },
-    {
-      "id": "50c18b99e2fdf54ebf63f4bdf24b1760bdbc4eb1",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -1300,20 +1365,6 @@
       "tags": []
     },
     {
-      "id": "e3060ab97cf76d8b431179d9dc392865a626c0c7",
-      "title": "GitHub Copilot CLI v1.0.129-2",
-      "summary": "**Fixed** - On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file. - On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-2",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-17T02:28:40.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "3bf7f4bcfffbb28843c94a5c4b6af488d1cf3a73",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -1347,20 +1398,6 @@
       "tags": []
     },
     {
-      "id": "471063cd504784d71f2bc237bbfed996d0fac84a",
-      "title": "GitHub Copilot CLI v1.0.129-1",
-      "summary": "**Added** - Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces. **Fixed** - Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-1",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-16T23:50:54.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "cb5a8ce434f0776c1958c6cc38a32b947e7bb0b3",
       "title": "GitHub CLI v2.108.0",
       "summary": "## Security Two security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.108.0` as soon as possible. `gh codespace cp` could treat a local source filename beginning with `-`…",
@@ -1371,20 +1408,6 @@
       "category": "github",
       "githubTopic": "platform",
       "tags": []
-    },
-    {
-      "id": "db9ad486999c818e5e4445a805cf7dfc7ed20de5",
-      "title": "GitHub Copilot CLI v1.0.129-0",
-      "summary": "**Added** - Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed. **Improved** -…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-0",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-16T20:34:17.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "f29ed358c1c116540c4c5be9ffdc42833cf665a3",
@@ -1811,18 +1834,6 @@
       "tags": []
     },
     {
-      "id": "44846521f1a069f24152b13b7da99138fac8ff8c",
-      "title": "Creative coding from algoraves to quantum computing",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "source": "The GitHub Blog",
-      "sourceUrl": "https://github.blog/",
-      "publishedAt": "2026-12-09T18:29:37.000Z",
-      "category": "github",
-      "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
       "id": "756019390af2caae52eed1eea5f9b965ef6f4fa8",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -1886,17 +1897,6 @@
       "source": "Microsoft Source — AI",
       "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
       "publishedAt": "2026-12-03T18:08:41.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/technology/ai/",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
       "category": "ai",
       "tags": []
     },
