@@ -1,8 +1,194 @@
 {
-  "generatedAt": "2026-12-29T14:35:25.377Z",
+  "generatedAt": "2026-12-30T13:42:32.117Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "14b2d5809146cac67e57447773c8c28c46787664",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "8914a7e818718d3d7f3252cec679e4353ab7041d",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "b0383381971fbc62a5ae7b877098e177f052f6d1",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "f9fcd9f2c6a600f9c1f917d82ee4fca6a11ee828",
+      "title": "GitHub Copilot CLI v1.0.130-18",
+      "summary": "**Fixed** - Prevent repeated automatic conversation compaction on consecutive turns when it frees too little context space. - Copilot Fusion subagents avoid reusing models that have already been rejected as unsupported in the session. -…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-18",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-30T01:19:11.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "674dbfc108e9557e6a73afd77dc1661588685712",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "9344b62c8f337d5a06e63eeeab129776764c94c5",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "d98e611d972f86f5b13f11e0067bad02cc7f7ca0",
+      "title": "GitHub Copilot CLI v1.0.130-17",
+      "summary": "**Improved** - Copilot Fusion starts processing the first prompt faster when it routes to a supported GPT model. **Fixed** - Start healthy extensions in new and resumed sessions even when an installed plugin has invalid manifest JSON. -…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-17",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-29T23:05:55.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "3893ff1c073a9fc82ba76aa3ff499440460472bb",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "68cf7cbb2521c71e612eb969c8872f503e10441e",
+      "title": "GitHub Copilot CLI v1.0.130-16",
+      "summary": "**Improved** - Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux **Fixed** - Show the correct context usage in the CLI footer before you send your first message. - `/chronicle reindex` finishes faster on large…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-16",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-29T19:59:26.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "50f336f457de32a8c055406ff2a55eb4dc371a36",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and…",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "source": "The GitHub Blog",
+      "sourceUrl": "https://github.blog/",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "category": "github",
+      "githubTopic": "advanced-security",
+      "tags": []
+    },
+    {
+      "id": "6f15d55e036261e723461bdfaab24b31ca5b9591",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "0a64d9598dfbb48a26870451a417ca9872ac71fe",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5b47fd950137b897dad4e09b49f559e31e397cbd",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "91e4d69ff76f253534921c86b12f38e015e3ce1e",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
       "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -168,28 +354,6 @@
       "tags": []
     },
     {
-      "id": "ceb80ababb200ff365d8b89f37191b33fecd251d",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of…",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "24aa254149a06849e19f666296e8271ed253fb63",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "d8e8d9067c217c4cab39cd6807353d208349c8ab",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -310,17 +474,6 @@
       ]
     },
     {
-      "id": "c1091c55604d60f6c2c34a84264fae6431734663",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "a16bd4bc31313fec6241aec5bf0d2471028921b7",
       "title": "GitHub Copilot CLI v1.0.130-9",
       "summary": "Fixes and changes",
@@ -386,17 +539,6 @@
       "tags": []
     },
     {
-      "id": "dd87d41dc2fa5cdd05b94bdebfe0a08ff88e7a55",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "e1e483354d52a5de74ba2dc2dfe4f62349bce220",
       "title": "Why tech made us feel insane this year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -415,17 +557,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-24T15:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
       "category": "ai",
       "tags": []
     },
@@ -530,17 +661,6 @@
       "tags": []
     },
     {
-      "id": "a7524814d28b6aa703aa85bd8a9b96812cfa0864",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "00c6b5b8fed3a89b6b40a0ebcf4ce47bb03f6079",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -600,28 +720,6 @@
       "tags": [
         "prerelease"
       ]
-    },
-    {
-      "id": "41bdf147202ec167fa4d71590442c30a1ccab699",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "e4e87d03088ce314d491c15279d954bfeab25cda",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "category": "ai",
-      "tags": []
     },
     {
       "id": "d804984951ee3f0bd674f4ddcadad6d0b1ef1cbb",
@@ -684,17 +782,6 @@
       "tags": []
     },
     {
-      "id": "a69e19d160c2a3d872fd02880d667012306348d2",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "dbd5e947011a769426730f9fb85aec18c12b9534",
       "title": "What if your data analytics agent can learn in between requests?",
       "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
@@ -704,17 +791,6 @@
       "publishedAt": "2026-12-22T16:00:00.000Z",
       "category": "github",
       "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
-      "id": "6c04f1d75921f796fc2a97a3a04259ec41b7a7f6",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "category": "ai",
       "tags": []
     },
     {
@@ -1146,20 +1222,6 @@
       "tags": []
     },
     {
-      "id": "66bb23ee35679217a283aa529b1037e9e19588b1",
-      "title": "GitHub Copilot CLI v1.0.129-5",
-      "summary": "Fixes and changes",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-5",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-18T02:14:56.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
@@ -1215,20 +1277,6 @@
       "tags": []
     },
     {
-      "id": "341c34973c8d04f7880495e83e37005428e61833",
-      "title": "GitHub Copilot CLI v1.0.129-4",
-      "summary": "**Fixed** - When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy. - Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-4",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-17T23:37:42.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "91706a6749a50cd6e3367fe086e2cbe2d28108e2",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and…",
@@ -1250,20 +1298,6 @@
       "publishedAt": "2026-12-17T21:45:45.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "c2c462a74e378753a7cea142ce1db45f7c0aeae8",
-      "title": "GitHub Copilot CLI v1.0.129-3",
-      "summary": "**Added** - Save folder access for future sessions in the same repository with `/add-dir --save` or eligible permission prompts. View saved folders with `/list-dirs` and revoke access with `/remove-dir`. **Improved** - `copilot sessions…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-3",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-17T20:45:20.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
@@ -1767,18 +1801,6 @@
       "tags": []
     },
     {
-      "id": "474adca662cdb0f384ee6dbe53621b472720f640",
-      "title": "GitHub availability report: November 2026",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-      "source": "The GitHub Blog",
-      "sourceUrl": "https://github.blog/",
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "category": "github",
-      "githubTopic": "developer-updates",
-      "tags": []
-    },
-    {
       "id": "349bca1a08ccae4750869ac2efe2355382531a88",
       "title": "Phonon TTS now speaks 15 languages",
       "summary": "Phonon TTS now speaks 15 languages",
@@ -1852,28 +1874,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-08T17:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "5356b7cf09b61cde9f0d2f25a8d8aec0ec3523f2",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/technology/ai/",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/technology/ai/",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
       "category": "ai",
       "tags": []
     },
