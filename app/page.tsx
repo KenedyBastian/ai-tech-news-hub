@@ -1,6 +1,7 @@
 import { loadNewsDataset } from "@/lib/newsStore";
-import { buildNewsResponse } from "@/lib/newsQuery";
+import { buildNewsResponse, selectTopStories } from "@/lib/newsQuery";
 import { NewsExplorer } from "@/components/NewsExplorer";
+import { TopStories } from "@/components/TopStories";
 import { ErrorState } from "@/components/StatusStates";
 
 export const revalidate = 300;
@@ -31,6 +32,7 @@ export default async function HomePage() {
           reputable publications, and the GitHub API. Search, filter, and jump
           straight to the original story.
         </p>
+        <TopStories items={selectTopStories(payload.items, 3)} />
       </section>
 
       <NewsExplorer

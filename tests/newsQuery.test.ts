@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { buildNewsResponse, queryNewsItems } from "@/lib/newsQuery";
+import {
+  buildNewsResponse,
+  queryNewsItems,
+  selectTopStories,
+} from "@/lib/newsQuery";
 import type { NewsItem } from "@/lib/types";
 
 const reference = new Date("2026-03-04T12:00:00.000Z"); // Wednesday of week 2026-03-02..09
@@ -53,6 +57,32 @@ describe("queryNewsItems", () => {
     expect(result[0].id).toBe("2");
   });
 
+  it("includes GitHub Advanced Security items when filtering by the security category", () => {
+    const withGhas = [
+      ...items,
+      makeItem({
+        id: "4",
+        title: "GitHub Advanced Security expands trial availability",
+        category: "github",
+        githubTopic: "advanced-security",
+        publishedAt: "2026-03-03T00:00:00.000Z", // in-week
+      }),
+      makeItem({
+        id: "5",
+        title: "GitHub Copilot CLI release notes",
+        category: "github",
+        githubTopic: "copilot",
+        publishedAt: "2026-03-03T00:00:00.000Z", // in-week
+      }),
+    ];
+    const result = queryNewsItems(
+      withGhas,
+      { category: "security" },
+      reference,
+    );
+    expect(result.map((i) => i.id)).toEqual(["4"]);
+  });
+
   it("filters by githubTopic", () => {
     const result = queryNewsItems(
       items,
@@ -61,6 +91,33 @@ describe("queryNewsItems", () => {
     );
     expect(result).toHaveLength(1);
     expect(result[0].id).toBe("2");
+  });
+
+  it("filters by tag, case-insensitively, across any category", () => {
+    const withTags = [
+      ...items,
+      makeItem({
+        id: "6",
+        title: "Microsoft earnings report",
+        category: "industry",
+        tags: ["Microsoft"],
+        publishedAt: "2026-03-03T00:00:00.000Z", // in-week
+      }),
+      makeItem({
+        id: "7",
+        title: "Azure AI update",
+        category: "developer-tools",
+        tags: ["microsoft"],
+        publishedAt: "2026-03-03T00:00:00.000Z", // in-week
+      }),
+    ];
+    const result = queryNewsItems(withTags, { tag: "microsoft" }, reference);
+    expect(result.map((i) => i.id).sort()).toEqual(["6", "7"]);
+    expect(
+      queryNewsItems(withTags, { tag: "MICROSOFT" }, reference).map(
+        (i) => i.id,
+      ),
+    ).toEqual(result.map((i) => i.id));
   });
 
   it("filters by free-text search across title", () => {
@@ -88,6 +145,69 @@ describe("queryNewsItems", () => {
     expect(result.map((i) => i.publishedAt)).toEqual(
       [...result.map((i) => i.publishedAt)].sort().reverse(),
     );
+  });
+});
+
+describe("selectTopStories", () => {
+  it("prioritizes the most recent AI-category items", () => {
+    const items = [
+      makeItem({
+        id: "ai-old",
+        category: "ai",
+        publishedAt: "2026-03-01T00:00:00.000Z",
+      }),
+      makeItem({
+        id: "github-new",
+        category: "github",
+        publishedAt: "2026-03-04T00:00:00.000Z",
+      }),
+      makeItem({
+        id: "ai-new",
+        category: "ai",
+        publishedAt: "2026-03-03T00:00:00.000Z",
+      }),
+    ];
+    const result = selectTopStories(items, 2);
+    expect(result.map((i) => i.id)).toEqual(["ai-new", "ai-old"]);
+  });
+
+  it("backfills with the most recent non-AI items when there aren't enough AI stories", () => {
+    const items = [
+      makeItem({
+        id: "ai-1",
+        category: "ai",
+        publishedAt: "2026-03-01T00:00:00.000Z",
+      }),
+      makeItem({
+        id: "github-1",
+        category: "github",
+        publishedAt: "2026-03-04T00:00:00.000Z",
+      }),
+      makeItem({
+        id: "industry-1",
+        category: "industry",
+        publishedAt: "2026-03-02T00:00:00.000Z",
+      }),
+    ];
+    const result = selectTopStories(items, 3);
+    expect(result.map((i) => i.id)).toEqual(["ai-1", "github-1", "industry-1"]);
+  });
+
+  it("never returns more than the requested count or duplicate ids", () => {
+    const items = Array.from({ length: 5 }, (_, i) =>
+      makeItem({
+        id: `ai-${i}`,
+        category: "ai",
+        publishedAt: new Date(2026, 2, i + 1).toISOString(),
+      }),
+    );
+    const result = selectTopStories(items, 3);
+    expect(result).toHaveLength(3);
+    expect(new Set(result.map((i) => i.id)).size).toBe(3);
+  });
+
+  it("returns an empty array when there are no items", () => {
+    expect(selectTopStories([], 3)).toEqual([]);
   });
 });
 
