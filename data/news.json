@@ -1,8 +1,94 @@
 {
-  "generatedAt": "2026-12-31T13:55:40.365Z",
+  "generatedAt": "2027-01-01T14:32:19.512Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "c6fd94d5401c2a2592104187c550af338a61f1c8",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5085c481458e89d5817f57655b8d9c748ee16956",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source": "Ars Technica — AI",
+      "sourceUrl": "https://arstechnica.com/ai/",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "7fd562f270949bbf791dbb7d5a80aab59635494c",
+      "title": "GitHub Copilot CLI v1.0.130-23",
+      "summary": "**Improved** - Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux. - `/chronicle reindex` uses less memory when rebuilding the index for large sessions. **Fixed** - Require review for shell commands that set…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-23",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2027-01-01T01:02:30.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "99afe2424f2315be38e1ed0a88856672d50291a4",
+      "title": "GitHub Copilot CLI v1.0.130-22",
+      "summary": "**Fixed** - A session opens again when the file behind an attached image was replaced by a named pipe or a device",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-22",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-31T22:50:14.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "99ae6a1162bfe48ba76ec835aa32eb2fc416a972",
+      "title": "GitHub Copilot CLI v1.0.130-21",
+      "summary": "**Added** - Set `timelineView` to `chronological` to see every message and tool call in order when starting or resuming a CLI session. **Fixed** - Restarting a local MCP server from /mcp now applies changes to your env setting without…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2026-12-31T20:00:21.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "c0d9030908fd4312ba522657eb2660216d2b365e",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "41d836294ae92fbccc70ba519a61e001df409941",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "c6effd7a310eec9783a9dab0091dfc9951f3e088",
       "title": "2026’s biggest power play",
@@ -131,6 +217,17 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-30T00:02:26.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -281,17 +378,6 @@
       "source": "The Verge — AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
       "publishedAt": "2026-12-29T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
       "category": "ai",
       "tags": []
     },
@@ -497,34 +583,6 @@
       "tags": []
     },
     {
-      "id": "837e578dc5201169a8051d555e6454c1211dc4ed",
-      "title": "GitHub Copilot CLI v1.0.130-11",
-      "summary": "**Improved** - See the first response begin sooner after startup and resume large sessions faster on Windows. **Fixed** - `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-11",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-25T23:12:45.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
-      "id": "0fe266afb9d174640e4cf4b7ca80c64e52a52913",
-      "title": "GitHub Copilot CLI v1.0.130-10",
-      "summary": "**Added** - Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests. **Improved** - Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-25T20:18:12.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "a16bd4bc31313fec6241aec5bf0d2471028921b7",
       "title": "GitHub Copilot CLI v1.0.130-9",
       "summary": "Fixes and changes",
@@ -619,28 +677,6 @@
       "source": "MIT Technology Review — AI",
       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "publishedAt": "2026-12-24T10:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "fa035a94507ef2b4014b226d899c5fefb4fc0706",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1098,20 +1134,6 @@
       "publishedAt": "2026-12-21T05:44:00.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "aa724095c75bfa998070cfed59c04082b7ec944b",
-      "title": "GitHub Copilot CLI v1.0.130-1",
-      "summary": "Fixes and changes",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-1",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-21T05:02:25.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "1c9692f31592071891a4b9fffa570728da91e533",
@@ -1580,17 +1602,6 @@
       "tags": []
     },
     {
-      "id": "6d93aeb792ef1713cfe10daed15aba1e1da9fc9b",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-      "source": "Ars Technica — AI",
-      "sourceUrl": "https://arstechnica.com/ai/",
-      "publishedAt": "2026-12-15T18:49:20.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "116f61e384eaefda5fca656db66ea69593eace5c",
       "title": "A more helpful creative agent in Google Flow",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
@@ -1843,17 +1854,6 @@
       "source": "Google AI Blog",
       "sourceUrl": "https://blog.google/technology/ai/",
       "publishedAt": "2026-12-09T22:30:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-12-09T19:14:53.000Z",
       "category": "ai",
       "tags": []
     },
