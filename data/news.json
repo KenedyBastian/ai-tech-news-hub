@@ -1,8 +1,83 @@
 {
-  "generatedAt": "2027-01-01T14:32:19.512Z",
+  "generatedAt": "2027-01-02T13:03:11.514Z",
   "isDemoDataset": false,
   "sourceCount": 13,
   "items": [
+    {
+      "id": "238a678dcfeb5858040ac8bdc5b3a18db2f18d80",
+      "title": "GitHub Copilot CLI v1.0.130-26",
+      "summary": "Fixes and changes",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-26",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2027-01-02T00:48:31.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "294b25e85a7e1321a7c1abb890dbac5c5e5654b3",
+      "title": "GitHub Copilot CLI v1.0.130-25",
+      "summary": "Fixes and changes",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-25",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2027-01-01T22:39:59.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "51d23a277cd237a07dc680e15b729b508d929124",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "c4b7fef0888aed43557a871976108e08918e5108",
+      "title": "GitHub Copilot CLI v1.0.130-24",
+      "summary": "**Improved** - Most model switches made during a running turn take effect on the next model request instead of waiting for the turn to finish. **Fixed** - Keep completed tool calls visible in session history after compaction - Plan mode…",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-24",
+      "source": "GitHub Copilot CLI Releases",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases",
+      "publishedAt": "2027-01-01T19:49:24.000Z",
+      "category": "github",
+      "githubTopic": "copilot",
+      "tags": [
+        "prerelease"
+      ]
+    },
+    {
+      "id": "ade22c93c6bf09853bd638108e3629805db6ee3a",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "source": "TechCrunch — Artificial Intelligence",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
+      "id": "953292800cf8febcfb94218079263322cdd8da3d",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge — AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "category": "ai",
+      "tags": []
+    },
     {
       "id": "c6fd94d5401c2a2592104187c550af338a61f1c8",
       "title": "Meet the new tech laws of 2027",
@@ -115,6 +190,17 @@
       ]
     },
     {
+      "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "category": "ai",
+      "tags": []
+    },
+    {
       "id": "2461c51a3c51a01795b1051b81d0b70ef0152862",
       "title": "GitHub Copilot CLI v1.0.130-19",
       "summary": "**Improved** - Improve compaction reliability when a different model summarizes a tool-heavy conversation. **Fixed** - Copilot Fusion keeps messages you send during a turn in context when it later compacts the conversation. - Fix Enter…",
@@ -217,17 +303,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-30T00:02:26.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -360,28 +435,6 @@
       "tags": []
     },
     {
-      "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge — AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
       "id": "93360efa514ae5330add659a3ff61459438137b6",
       "title": "GitHub Copilot CLI v1.0.130-15",
       "summary": "**Fixed** - Follow-up requests to WebSocket-enabled models recover when the server no longer recognizes the previous response, instead of failing with a 400 internal server error.",
@@ -389,20 +442,6 @@
       "source": "GitHub Copilot CLI Releases",
       "sourceUrl": "https://github.com/github/copilot-cli/releases",
       "publishedAt": "2026-12-29T01:11:50.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
-      "id": "189119f72cb0c7fbf4bce9deec81783bc2368a2f",
-      "title": "GitHub Copilot CLI v1.0.130-14",
-      "summary": "**Fixed** - Show shell command output inline in Zed and other ACP clients that support terminal output. - Pressing Esc twice restores an unanswered prompt for editing even if it had to wait before it ran, for example during a managed…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-14",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-28T22:56:24.000Z",
       "category": "github",
       "githubTopic": "copilot",
       "tags": [
@@ -441,20 +480,6 @@
       "publishedAt": "2026-12-28T20:33:01.000Z",
       "category": "ai",
       "tags": []
-    },
-    {
-      "id": "ea8ea761d974253da80433c8ff4c7a1d430978ac",
-      "title": "GitHub Copilot CLI v1.0.130-13",
-      "summary": "**Improved** - With saved command rules, a script that reads a file outside the allowed folders through a quoted variable now asks for permission, unless it also runs a script file. Use --add-dir to allow a folder **Fixed** - Fix…",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-13",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-28T20:09:20.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
     },
     {
       "id": "1710eb37c656ce8d385896b9bc9f56e363951087",
@@ -558,20 +583,6 @@
       "tags": []
     },
     {
-      "id": "cbb8a5c10c62fb45b0ed6044b5ad6ca108f55e6e",
-      "title": "GitHub Copilot CLI v1.0.130-12",
-      "summary": "Fixes and changes",
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-12",
-      "source": "GitHub Copilot CLI Releases",
-      "sourceUrl": "https://github.com/github/copilot-cli/releases",
-      "publishedAt": "2026-12-26T01:19:02.000Z",
-      "category": "github",
-      "githubTopic": "copilot",
-      "tags": [
-        "prerelease"
-      ]
-    },
-    {
       "id": "c29ce0efef089af14631f4c1a8df753e073b7033",
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -655,17 +666,6 @@
       "source": "TechCrunch — Artificial Intelligence",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "publishedAt": "2026-12-24T16:01:28.000Z",
-      "category": "ai",
-      "tags": []
-    },
-    {
-      "id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "source": "TechCrunch — Artificial Intelligence",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
       "category": "ai",
       "tags": []
     },
@@ -1947,29 +1947,6 @@
       "publishedAt": "2026-11-19T15:51:00.000Z",
       "category": "github",
       "githubTopic": "advanced-security",
-      "tags": []
-    },
-    {
-      "id": "54bd8fb0a2834623d8a0fb1acfcff29d6a722834",
-      "title": "GitHub CLI v2.105.0",
-      "summary": "## What's Changed ## Subscribe to GitHub Event Streams with `gh event` (preview) The new `gh event` command set lets agents, integrations, and scripts wait for pull request changes instead of polling GitHub: ```shell # Wait for a review…",
-      "url": "https://github.com/cli/cli/releases/tag/v2.105.0",
-      "source": "GitHub CLI Releases",
-      "sourceUrl": "https://github.com/cli/cli/releases",
-      "publishedAt": "2026-11-18T00:18:35.000Z",
-      "category": "github",
-      "githubTopic": "platform",
-      "tags": []
-    },
-    {
-      "id": "2adb42fb63722b0af73f8f6a9eaa8fd97bc59963",
-      "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
-      "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source.",
-      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences",
-      "source": "Microsoft Source — AI",
-      "sourceUrl": "https://news.microsoft.com/source/topics/ai/",
-      "publishedAt": "2026-11-17T18:10:16.000Z",
-      "category": "ai",
       "tags": []
     }
   ]

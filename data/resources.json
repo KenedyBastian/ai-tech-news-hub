@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:42:19.021Z",
+  "generatedAt": "2027-01-02T13:13:10.570Z",
   "entries": [
     {
       "id": "ms-genai-for-beginners",
@@ -7,7 +7,7 @@
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "description": "Microsoft's free 21-lesson curriculum covering generative AI fundamentals, prompt engineering, and building real applications.",
       "category": "ai-learning",
-      "stars": 126350,
+      "stars": 126392,
       "topics": [
         "ai",
         "azure",
@@ -24,7 +24,7 @@
         "semantic-search",
         "transformers"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "ms-ai-for-beginners",
@@ -32,7 +32,7 @@
       "url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "A 12-week, 24-lesson curriculum from Microsoft covering classic and modern AI concepts with hands-on notebooks.",
       "category": "ai-learning",
-      "stars": 72382,
+      "stars": 72409,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -45,7 +45,7 @@
         "nlp",
         "rnn"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "openai-cookbook",
@@ -53,13 +53,13 @@
       "url": "https://github.com/openai/openai-cookbook",
       "description": "Official example code and guides for common tasks with the OpenAI API, from embeddings to function calling.",
       "category": "ai-learning",
-      "stars": 78915,
+      "stars": 78936,
       "topics": [
         "chatgpt",
         "openai",
         "openai-api"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "prompt-engineering-guide",
@@ -67,7 +67,7 @@
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
       "description": "A widely used, community-maintained guide to prompt engineering techniques for large language models.",
       "category": "ai-learning",
-      "stars": 81129,
+      "stars": 81145,
       "topics": [
         "agent",
         "agents",
@@ -81,7 +81,7 @@
         "prompt-engineering",
         "rag"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "github-copilot-cli",
@@ -91,7 +91,7 @@
       "category": "developer-tools-agents",
       "stars": 11626,
       "topics": [],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "microsoft-autogen",
@@ -99,7 +99,7 @@
       "url": "https://github.com/microsoft/autogen",
       "description": "Microsoft's framework for building multi-agent conversational AI applications and workflows.",
       "category": "developer-tools-agents",
-      "stars": 62030,
+      "stars": 62035,
       "topics": [
         "agentic",
         "agentic-agi",
@@ -112,7 +112,7 @@
         "llm-agent",
         "llm-framework"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "langgraph",
@@ -120,7 +120,7 @@
       "url": "https://github.com/langchain-ai/langgraph",
       "description": "A low-level orchestration framework from LangChain for building stateful, long-running AI agents.",
       "category": "developer-tools-agents",
-      "stars": 47092,
+      "stars": 47134,
       "topics": [
         "agents",
         "ai",
@@ -141,7 +141,7 @@
         "python",
         "rag"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "openhands",
@@ -149,7 +149,7 @@
       "url": "https://github.com/OpenHands/OpenHands",
       "description": "An open-source platform for autonomous software-engineering agents that can write code, run commands, and browse the web.",
       "category": "developer-tools-agents",
-      "stars": 96821,
+      "stars": 96856,
       "topics": [
         "agent",
         "artificial-intelligence",
@@ -161,7 +161,7 @@
         "llm",
         "openai"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "continue",
@@ -177,7 +177,7 @@
         "developer-tools",
         "open-source"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "langchain",
@@ -185,7 +185,7 @@
       "url": "https://github.com/langchain-ai/langchain",
       "description": "A widely adopted framework for building applications powered by large language models, with broad integration support.",
       "category": "llm-apps",
-      "stars": 151430,
+      "stars": 151451,
       "topics": [
         "agents",
         "ai",
@@ -208,7 +208,7 @@
         "rag",
         "typescript"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "llama-index",
@@ -216,7 +216,7 @@
       "url": "https://github.com/run-llama/llama_index",
       "description": "A data framework for connecting custom data sources to large language models for retrieval-augmented generation.",
       "category": "llm-apps",
-      "stars": 53427,
+      "stars": 53437,
       "topics": [
         "agents",
         "application",
@@ -229,7 +229,7 @@
         "rag",
         "vector-database"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "ollama",
@@ -237,7 +237,7 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Run open-source large language models locally with a simple CLI, API, and model library.",
       "category": "llm-apps",
-      "stars": 192116,
+      "stars": 192211,
       "topics": [
         "deepseek",
         "gemma",
@@ -254,7 +254,7 @@
         "ollama",
         "qwen"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "vercel-ai-sdk",
@@ -262,7 +262,7 @@
       "url": "https://github.com/vercel/ai",
       "description": "A TypeScript toolkit for building AI-powered applications and agents with streaming UI support across frameworks.",
       "category": "llm-apps",
-      "stars": 28839,
+      "stars": 28856,
       "topics": [
         "anthropic",
         "artificial-intelligence",
@@ -280,7 +280,7 @@
         "vercel",
         "vue"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "codeql",
@@ -288,7 +288,7 @@
       "url": "https://github.com/github/codeql",
       "description": "GitHub's semantic code analysis engine used to find security vulnerabilities across large codebases.",
       "category": "security",
-      "stars": 10587,
+      "stars": 10590,
       "topics": [
         "codeql",
         "github-advanced-security",
@@ -296,7 +296,7 @@
         "semmle-ql",
         "works-with-codespaces"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "trivy",
@@ -304,7 +304,7 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "A comprehensive, easy-to-use vulnerability and misconfiguration scanner for containers, code, and infrastructure.",
       "category": "security",
-      "stars": 41543,
+      "stars": 41558,
       "topics": [
         "containers",
         "devsecops",
@@ -322,7 +322,7 @@
         "vulnerability-detection",
         "vulnerability-scanners"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "owasp-cheatsheets",
@@ -330,7 +330,7 @@
       "url": "https://github.com/OWASP/CheatSheetSeries",
       "description": "Concise, actionable application-security guidance covering common vulnerability classes and defenses.",
       "category": "security",
-      "stars": 34745,
+      "stars": 34756,
       "topics": [
         "application-security",
         "appsec",
@@ -340,7 +340,7 @@
         "owasp",
         "security"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "semgrep",
@@ -348,7 +348,7 @@
       "url": "https://github.com/semgrep/semgrep",
       "description": "A fast, open-source static analysis tool for finding bugs and enforcing code standards using lightweight rules.",
       "category": "security",
-      "stars": 18633,
+      "stars": 18649,
       "topics": [
         "c",
         "go",
@@ -364,7 +364,7 @@
         "static-code-analysis",
         "typescript"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "backstage",
@@ -372,7 +372,7 @@
       "url": "https://github.com/backstage/backstage",
       "description": "An open platform for building developer portals, created at Spotify and now a CNCF graduated project.",
       "category": "platform-engineering",
-      "stars": 35145,
+      "stars": 35152,
       "topics": [
         "backstage",
         "cncf",
@@ -384,7 +384,7 @@
         "microservices",
         "self-service-portal"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "kubernetes",
@@ -392,14 +392,14 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "The industry-standard open-source system for automating deployment, scaling, and management of containerized applications.",
       "category": "platform-engineering",
-      "stars": 128108,
+      "stars": 128126,
       "topics": [
         "cncf",
         "containers",
         "go",
         "kubernetes"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "argo-cd",
@@ -407,7 +407,7 @@
       "url": "https://github.com/argoproj/argo-cd",
       "description": "A declarative, GitOps continuous-delivery tool for Kubernetes.",
       "category": "platform-engineering",
-      "stars": 24943,
+      "stars": 24949,
       "topics": [
         "argo",
         "argo-cd",
@@ -426,7 +426,7 @@
         "kustomize",
         "pipeline"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "crossplane",
@@ -434,7 +434,7 @@
       "url": "https://github.com/crossplane/crossplane",
       "description": "A framework for building cloud-native control planes to compose and manage infrastructure as Kubernetes resources.",
       "category": "platform-engineering",
-      "stars": 12339,
+      "stars": 12340,
       "topics": [
         "cloud-computing",
         "cloud-management",
@@ -448,7 +448,7 @@
         "multicloud",
         "serverless"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     },
     {
       "id": "pulumi",
@@ -456,7 +456,7 @@
       "url": "https://github.com/pulumi/pulumi",
       "description": "Infrastructure as code using familiar general-purpose programming languages instead of YAML or DSLs.",
       "category": "platform-engineering",
-      "stars": 26052,
+      "stars": 26057,
       "topics": [
         "aws",
         "azure",
@@ -477,7 +477,7 @@
         "serverless",
         "typescript"
       ],
-      "metadataFetchedAt": "2027-01-01T14:42:19.021Z"
+      "metadataFetchedAt": "2027-01-02T13:13:10.570Z"
     }
   ]
 }
